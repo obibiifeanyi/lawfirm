@@ -33,11 +33,9 @@ DEBUG = os.environ.get('DEBUG', 'True').lower() == 'true'
 ALLOWED_HOSTS = [
     'carlosfernandezlawfirm.online',
     'www.carlosfernandezlawfirm.online',
-    'law-firm-website.herokuapp.com',
+    'carlos-fernandez-law-firm.onrender.com',
     'localhost',
-    '127.0.0.1',
-    '.vercel.app',
-    '.now.sh'
+    '127.0.0.1'
 ]
 
 
@@ -89,6 +87,7 @@ CRISPY_TEMPLATE_PACK = 'bootstrap4'
 
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
+    'whitenoise.middleware.WhiteNoiseMiddleware',
     'django.contrib.sessions.middleware.SessionMiddleware',
     'django.middleware.common.CommonMiddleware',
     'django.middleware.csrf.CsrfViewMiddleware',
@@ -172,19 +171,22 @@ USE_TZ = True
 
 STATIC_URL = '/static/'
 STATICFILES_DIRS = [os.path.join(BASE_DIR, 'static')]
-STATIC_ROOT = os.path.join(BASE_DIR, 'staticfiles_build', 'static')
+STATIC_ROOT = os.path.join(BASE_DIR, 'staticfiles')
+
+# WhiteNoise configuration
+STATICFILES_STORAGE = 'whitenoise.storage.CompressedManifestStaticFilesStorage'
 
 MEDIA_URL = '/media/'
 MEDIA_ROOT = os.path.join(BASE_DIR, 'media')
 
-# Use Cloudinary in production if credentials are available
+# Use Cloudinary for media files if credentials are available
 if os.environ.get('CLOUDINARY_URL') or (
     os.environ.get('CLOUDINARY_CLOUD_NAME') and
     os.environ.get('CLOUDINARY_API_KEY') and
     os.environ.get('CLOUDINARY_API_SECRET')
 ):
-    STATICFILES_STORAGE = 'cloudinary_storage.storage.StaticHashedCloudinaryStorage'
     DEFAULT_FILE_STORAGE = 'cloudinary_storage.storage.MediaCloudinaryStorage'
+    # Keep WhiteNoise for static files
 
 # Default primary key field type
 # https://docs.djangoproject.com/en/3.2/ref/settings/#default-auto-field
