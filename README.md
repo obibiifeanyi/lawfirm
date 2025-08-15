@@ -1,12 +1,48 @@
-# De Jure Law Firm
+# Carlos Fernandez Law Firm
 (Developer: Kristina Orlichenko, github: kristaal)
 ![Mockup image](static/img/am_I_responsive.png)
 <br>
-[Live webpage](https://law-firm-website.herokuapp.com/)
+[Live webpage](https://carlosfernandezlawfirm.online/)
 <br>
 [Github Repository](https://github.com/Kristaal/Law-Firm-Website)
 
-This project is built as part of the Code Institute Full Stack Software Development course. This is the website for Law Firm. The main goal of this project is to give a user the ability to book consultation at the De Jure Law Firm. User should also get a good feeling for the law firm and know what to expect. If the user books an appointment, they should be able to make updates to their appointments and delete it. Also users have ability to register, read, comment and leave a like on a blog.
+This project is built as part of the Code Institute Full Stack Software Development course. This is the website for Carlos Fernandez Law Firm. The main goal of this project is to give a user the ability to book consultation at the Carlos Fernandez Law Firm. User should also get a good feeling for the law firm and know what to expect. If the user books an appointment, they should be able to make updates to their appointments and delete it. Also users have ability to register, read, comment and leave a like on a blog.
+
+## 🚀 Vercel Deployment
+
+This project is configured for deployment on Vercel serverless platform.
+
+### Prerequisites
+- Vercel account
+- GitHub repository
+
+### Deployment Steps
+
+1. **Push to GitHub**
+   ```bash
+   git add .
+   git commit -m "Prepare for Vercel deployment"
+   git push origin main
+   ```
+
+2. **Deploy to Vercel**
+   - Go to [vercel.com](https://vercel.com)
+   - Import your GitHub repository
+   - Vercel will automatically detect the Django project
+   - Set environment variables (if needed)
+
+3. **Custom Domain**
+   - In Vercel dashboard, go to your project settings
+   - Add custom domain: `carlosfernandezlawfirm.online`
+   - Configure DNS settings as instructed by Vercel
+
+### Environment Variables
+For production deployment, set these in Vercel:
+- `SECRET_KEY`: Django secret key
+- `DEBUG`: `False`
+- `DATABASE_URL`: Database connection string (optional)
+- `CLOUDINARY_URL`: Cloudinary URL for media files (optional)
+
 <hr>
 
 ## Table of Content
@@ -60,7 +96,7 @@ This project is built as part of the Code Institute Full Stack Software Developm
 <hr>
 
 ## Project Goals 
-This project is built as part of the Code Institute Full Stack Software Development course. This is the website for Law Firm. The main goal of this project is to give a user the ability to book consultation at the De Jure Law Firm. User should also get a good feeling for the law firm and know what to expect. If the user books an appointment, they should be able to make updates to their appointments and delete it. Also users have ability to register, read, comment and leave a like on a blog.
+This project is built as part of the Code Institute Full Stack Software Development course. This is the website for Law Firm. The main goal of this project is to give a user the ability to book consultation at the Carlos Fernandez Law Firm. User should also get a good feeling for the law firm and know what to expect. If the user books an appointment, they should be able to make updates to their appointments and delete it. Also users have ability to register, read, comment and leave a like on a blog.
 
 ### User Goals 
 - Find a law firm that provides good quality and professional legal services

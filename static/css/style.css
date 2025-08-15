@@ -1,6 +1,13 @@
 /* general styles */
 body {
-    font-family: 'Noto Serif Lao', serif;
+    font-family: 'Unica One', cursive;
+}
+
+/* Headers styling */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Unica One', cursive;
+    text-transform: uppercase;
+    letter-spacing: 1px;
 }
 .row {
     margin: 0;
@@ -44,6 +51,21 @@ body {
     background: #28251f;
     font-size: large;
 }
+
+/* Navbar brand (text logo) styling */
+.navbar-brand {
+    font-size: 2.5rem !important;
+    font-weight: bold !important;
+    font-family: 'Unica One', cursive !important;
+    text-transform: uppercase !important;
+    letter-spacing: 2px !important;
+    color: #cda45e !important;
+}
+
+.navbar-brand:hover {
+    color: #fff !important;
+}
+
 #nav-home, #nav-about, #nav-blog, #nav-contact, #navbarDropdown {
     color: #fff;
 }
@@ -51,6 +73,32 @@ body {
 #book-btn, #book-btn-main {
     border-color: #cda45e;
     color: #cda45e;
+}
+
+#book-btn-main {
+    font-size: 1.4rem;
+    padding: 15px 35px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-top: 1rem;
+    background: linear-gradient(45deg, #cda45e, #e6c068);
+    border: none;
+    color: #fff;
+    box-shadow: 0 4px 15px rgba(205, 164, 94, 0.4);
+    transition: all 0.3s ease;
+    transform: translateY(0);
+}
+
+#book-btn-main:hover {
+    background: linear-gradient(45deg, #e6c068, #f0d078);
+    box-shadow: 0 8px 25px rgba(205, 164, 94, 0.6);
+    transform: translateY(-3px);
+    color: #fff;
+}
+
+#book-btn-main:active {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 15px rgba(205, 164, 94, 0.4);
 }
 
 /* main background */
@@ -67,11 +115,288 @@ body {
 }
   
 #background-text{
-    padding: 40px;  
+    padding: 40px;
+    text-align: left;
 }
-  
+
+/* Hero section text sizing */
+#background-text h1 {
+    font-size: 3.5rem;
+    font-weight: bold;
+    line-height: 1.2;
+    margin-bottom: 1.5rem;
+}
+
+#background-text h3 {
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
 #background-text h5 {
-    font-family: 'Tiro Devanagari Hindi', serif;
+    font-family: 'Unica One', cursive;
+    font-size: 1.5rem;
+    line-height: 1.4;
+    margin-bottom: 2rem;
+}
+
+/* Contact info styling in hero section */
+.contact-info {
+    font-size: 1.3rem;
+    line-height: 1.8;
+    margin-bottom: 2rem;
+}
+
+.contact-info .mb-2, .contact-info .mb-3 {
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+.contact-info i {
+    color: #cda45e;
+    margin-right: 12px;
+    width: 25px;
+    font-size: 1.4rem;
+}
+
+/* Contact Details Page Styling */
+.contact-details {
+    background: linear-gradient(115deg, #141313, #282A2B, #5B3016);
+    color: #fff;
+    min-height: 100vh;
+}
+
+.contact-info-card, .contact-form-card {
+    background: rgba(26, 24, 20, 0.9);
+    padding: 2.5rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(205, 164, 94, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-info-card:hover, .contact-form-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+}
+
+.contact-item {
+    display: flex;
+    align-items: flex-start;
+    padding: 1.5rem;
+    background: rgba(205, 164, 94, 0.1);
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.contact-item:hover {
+    background: rgba(205, 164, 94, 0.2);
+    transform: translateX(10px);
+}
+
+.contact-icon {
+    background: linear-gradient(45deg, #cda45e, #e6c068);
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 1.5rem;
+    flex-shrink: 0;
+}
+
+.contact-icon i {
+    font-size: 1.5rem;
+    color: #fff;
+}
+
+.contact-content h5 {
+    color: #cda45e;
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+}
+
+.contact-content p {
+    margin: 0;
+    line-height: 1.6;
+    color: #fff;
+}
+
+/* Contact Form Styling */
+.contact-form .form-control {
+    background: rgba(255, 255, 255, 0.1);
+    border: 2px solid rgba(205, 164, 94, 0.3);
+    color: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.contact-form .form-control:focus {
+    background: rgba(255, 255, 255, 0.15);
+    border-color: #cda45e;
+    box-shadow: 0 0 0 0.2rem rgba(205, 164, 94, 0.25);
+    color: #fff;
+}
+
+.contact-form .form-control::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.contact-submit-btn {
+    background: linear-gradient(45deg, #cda45e, #e6c068);
+    border: none;
+    padding: 15px 30px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    transform: translateY(0);
+}
+
+.contact-submit-btn:hover {
+    background: linear-gradient(45deg, #e6c068, #f0d078);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(205, 164, 94, 0.4);
+}
+
+/* Additional Info Section */
+.additional-info {
+    margin-top: 3rem;
+    padding: 2rem 0;
+}
+
+.info-box {
+    background: rgba(26, 24, 20, 0.8);
+    padding: 2rem;
+    border-radius: 10px;
+    text-align: center;
+    height: 100%;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(205, 164, 94, 0.2);
+}
+
+.info-box:hover {
+    transform: translateY(-10px);
+    background: rgba(205, 164, 94, 0.1);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.info-box i {
+    color: #cda45e;
+    margin-bottom: 1rem;
+}
+
+.info-box h5 {
+    color: #cda45e;
+    margin-bottom: 1rem;
+}
+
+.info-box p {
+    color: #fff;
+    margin: 0;
+}
+
+/* Micro-interactions and animations */
+.contact-item {
+    position: relative;
+    overflow: hidden;
+}
+
+.contact-item::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(205, 164, 94, 0.2), transparent);
+    transition: left 0.5s ease;
+}
+
+.contact-item:hover::before {
+    left: 100%;
+}
+
+/* Navbar micro-interactions */
+.nav-link {
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -5px;
+    left: 50%;
+    background: #cda45e;
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+.nav-link:hover {
+    color: #cda45e !important;
+    transform: translateY(-2px);
+}
+
+/* Button pulse animation */
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(205, 164, 94, 0.7);
+    }
+    70% {
+        box-shadow: 0 0 0 10px rgba(205, 164, 94, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(205, 164, 94, 0);
+    }
+}
+
+.contact-submit-btn:focus {
+    animation: pulse 1.5s infinite;
+}
+
+/* Form field animations */
+.form-control {
+    position: relative;
+}
+
+.form-control:focus {
+    animation: glow 0.5s ease-in-out;
+}
+
+@keyframes glow {
+    0% {
+        box-shadow: 0 0 5px rgba(205, 164, 94, 0.3);
+    }
+    50% {
+        box-shadow: 0 0 20px rgba(205, 164, 94, 0.6);
+    }
+    100% {
+        box-shadow: 0 0 5px rgba(205, 164, 94, 0.3);
+    }
+}
+
+/* Icon rotation on hover */
+.contact-icon {
+    transition: all 0.3s ease;
+}
+
+.contact-item:hover .contact-icon {
+    transform: rotate(360deg) scale(1.1);
+}
+
+/* Smooth scrolling for the entire page */
+html {
+    scroll-behavior: smooth;
 }
 
 /* why us */
@@ -140,6 +465,71 @@ body {
 @media (min-width: 1024px) {
     .about {
       background-attachment: fixed;
+    }
+}
+
+/* Responsive text sizing for hero section */
+@media (max-width: 768px) {
+    #background-text h1 {
+        font-size: 2.5rem;
+    }
+
+    #background-text h3 {
+        font-size: 1.5rem;
+    }
+
+    #background-text h5 {
+        font-size: 1.2rem;
+    }
+
+    .contact-info {
+        font-size: 1.1rem;
+    }
+
+    .contact-info .mb-2, .contact-info .mb-3 {
+        font-size: 1rem;
+    }
+
+    .navbar-brand {
+        font-size: 2rem !important;
+    }
+
+    #book-btn-main {
+        font-size: 1.2rem;
+        padding: 12px 25px;
+    }
+}
+
+@media (max-width: 480px) {
+    #background-text h1 {
+        font-size: 2rem;
+    }
+
+    #background-text h3 {
+        font-size: 1.3rem;
+    }
+
+    .navbar-brand {
+        font-size: 1.8rem !important;
+    }
+
+    .contact-info-card, .contact-form-card {
+        padding: 1.5rem;
+    }
+
+    .contact-item {
+        padding: 1rem;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .contact-icon {
+        margin-right: 0;
+        margin-bottom: 1rem;
+    }
+
+    .info-box {
+        padding: 1.5rem;
     }
 }
 

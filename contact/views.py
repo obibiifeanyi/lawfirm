@@ -5,6 +5,13 @@ from django.contrib import messages
 from .forms import ContactForm
 
 
+def contact_details(request):
+    """
+    A function to display contact details page
+    """
+    return render(request, 'contact-details.html')
+
+
 @login_required
 def contact_page(request):
     """

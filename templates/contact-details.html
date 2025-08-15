@@ -1,0 +1,146 @@
+{% extends "base.html" %}
+{% load static %}
+{% block content %}
+
+<!-- Background image -->
+<div class="container-fluid" >
+  <div class="bg-image" id="main-background" style="height: 50vh;">
+    <div class="row py-4">
+      <div class="col-sm-12 col-md-6" id="background-text">
+        <div class="main-img py-5">
+          <h1 class="text-white p-2" data-aos="fade-right"><strong>CONTACT US</strong></h1>
+        </div>      
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Contact Details Section -->
+<section id="contact-details" class="contact-details py-5">
+  <div class="container" data-aos="fade-up">
+    <div class="section-title text-center mb-5">
+      <h2>GET IN TOUCH</h2>
+      <p>REACH OUT TO US FOR LEGAL CONSULTATION</p>
+    </div>
+
+    <div class="row">
+      <!-- Contact Information -->
+      <div class="col-lg-6 mb-4" data-aos="fade-right" data-aos-delay="100">
+        <div class="contact-info-card h-100">
+          <h3 class="mb-4">CONTACT INFORMATION</h3>
+          
+          <div class="contact-item mb-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="contact-icon">
+              <i class="fa fa-map-marker-alt"></i>
+            </div>
+            <div class="contact-content">
+              <h5>ADDRESS</h5>
+              <p>Plaza Del Rey 28<br>28004 Madrid, Spain</p>
+            </div>
+          </div>
+
+          <div class="contact-item mb-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="contact-icon">
+              <i class="fa fa-phone"></i>
+            </div>
+            <div class="contact-content">
+              <h5>PHONE & FAX</h5>
+              <p>+34-612 534 755</p>
+            </div>
+          </div>
+
+          <div class="contact-item mb-4" data-aos="fade-up" data-aos-delay="400">
+            <div class="contact-icon">
+              <i class="fa fa-envelope"></i>
+            </div>
+            <div class="contact-content">
+              <h5>EMAIL</h5>
+              <p>info@carlosfernandezlawfirm.online</p>
+            </div>
+          </div>
+
+          <div class="contact-item mb-4" data-aos="fade-up" data-aos-delay="500">
+            <div class="contact-icon">
+              <i class="fa fa-clock"></i>
+            </div>
+            <div class="contact-content">
+              <h5>OFFICE HOURS</h5>
+              <p>Monday - Friday: 9:00 AM - 6:00 PM<br>
+                 Saturday: 10:00 AM - 2:00 PM<br>
+                 Sunday: Closed</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="col-lg-6 mb-4" data-aos="fade-left" data-aos-delay="100">
+        <div class="contact-form-card h-100">
+          <h3 class="mb-4">SEND US A MESSAGE</h3>
+          <form class="contact-form" data-aos="fade-up" data-aos-delay="200">
+            <div class="form-group mb-3">
+              <input type="text" class="form-control" placeholder="YOUR NAME" required>
+            </div>
+            <div class="form-group mb-3">
+              <input type="email" class="form-control" placeholder="YOUR EMAIL" required>
+            </div>
+            <div class="form-group mb-3">
+              <input type="tel" class="form-control" placeholder="YOUR PHONE">
+            </div>
+            <div class="form-group mb-3">
+              <select class="form-control" required>
+                <option value="">SELECT LEGAL SERVICE</option>
+                <option value="corporate">CORPORATE LAW</option>
+                <option value="family">FAMILY LAW</option>
+                <option value="criminal">CRIMINAL DEFENSE</option>
+                <option value="real-estate">REAL ESTATE</option>
+                <option value="immigration">IMMIGRATION</option>
+                <option value="other">OTHER</option>
+              </select>
+            </div>
+            <div class="form-group mb-4">
+              <textarea class="form-control" rows="5" placeholder="YOUR MESSAGE" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg btn-block contact-submit-btn" data-aos="zoom-in" data-aos-delay="300">
+              SEND MESSAGE
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- Additional Information -->
+    <div class="row mt-5">
+      <div class="col-12" data-aos="fade-up" data-aos-delay="600">
+        <div class="additional-info text-center">
+          <h3 class="mb-4">WHY CHOOSE CARLOS FERNANDEZ LAW FIRM?</h3>
+          <div class="row">
+            <div class="col-md-4 mb-3" data-aos="flip-up" data-aos-delay="700">
+              <div class="info-box">
+                <i class="fa fa-balance-scale fa-3x mb-3"></i>
+                <h5>EXPERIENCED LEGAL TEAM</h5>
+                <p>Over 20 years of combined legal experience</p>
+              </div>
+            </div>
+            <div class="col-md-4 mb-3" data-aos="flip-up" data-aos-delay="800">
+              <div class="info-box">
+                <i class="fa fa-handshake fa-3x mb-3"></i>
+                <h5>PERSONALIZED SERVICE</h5>
+                <p>Tailored legal solutions for each client</p>
+              </div>
+            </div>
+            <div class="col-md-4 mb-3" data-aos="flip-up" data-aos-delay="900">
+              <div class="info-box">
+                <i class="fa fa-award fa-3x mb-3"></i>
+                <h5>PROVEN RESULTS</h5>
+                <p>Successful track record in various legal matters</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% endblock %}
